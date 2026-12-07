@@ -1,0 +1,11 @@
+{
+  "name": "kyanet-lens",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Kyanet Lens browser extension",
+  "scripts": {
+    "test": "node --test test/detect.test.js",
+    "zip": "zip -r kyanet-lens.zip manifest.json src icons LICENSE README.md"
+  },
+  "license": "MIT"
+}

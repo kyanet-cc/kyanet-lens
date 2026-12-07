@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Kyanet Lens",
+  "version": "0.1.0",
+  "description": "Underlines IP addresses and domains on any page. Click one for network, location, DNS and threat info from free public sources.",
+  "icons": { "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://stat.ripe.net/*",
+    "https://ipwho.is/*",
+    "https://cloudflare-dns.com/*",
+    "https://rdap.org/*",
+    "https://check.torproject.org/*",
+    "https://feodotracker.abuse.ch/*",
+    "https://api.greynoise.io/*",
+    "https://otx.alienvault.com/*",
+    "https://www.virustotal.com/*"
+  ],
+  "background": { "service_worker": "src/background.js", "scripts": ["src/background.js"] },
+  "content_scripts": [
+    { "matches": ["http://*/*", "https://*/*"], "js": ["src/detect.js", "src/content.js"], "run_at": "document_idle" }
+  ],
+  "options_ui": { "page": "src/options.html", "open_in_tab": true },
+  "action": { "default_title": "Kyanet Lens", "default_popup": "src/options.html" },
+  "browser_specific_settings": { "gecko": { "id": "lens@kyanet.cc", "strict_min_version": "121.0" } }
+}

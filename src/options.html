@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Kyanet Lens</title>
+<style>*{box-sizing:border-box}body{background:#000;color:#f4ecff;font:13px/1.5 system-ui,sans-serif;margin:0;padding:18px;min-width:330px;max-width:520px}
+h1{font-size:15px;font-weight:400;letter-spacing:.2em;color:#f0a6ff;margin:0 0 12px}label{display:block;margin:12px 0 4px;color:#f4ecffb0}
+input[type=text],input[type=password],textarea{width:100%;background:#000;color:#f4ecff;border:1px solid #f0a6ff66;border-radius:7px;padding:7px;font:inherit}
+button{font:inherit;color:#f0a6ff;background:#000;border:1px solid #f0a6ff;border-radius:7px;padding:6px 14px;cursor:pointer;margin-top:14px}button:hover{background:#f0a6ff1f}
+.n{color:#f4ecff80;font-size:11px;margin-top:4px}</style></head><body>
+<h1>KYANET LENS</h1>
+<label><input type="checkbox" id="en"> Underline IPs and domains on pages</label>
+<label for="bl">Sites to skip (one domain per line)</label><textarea id="bl" rows="3" placeholder="example.com"></textarea>
+<label for="vt">VirusTotal API key (optional, used only when you press the VirusTotal button)</label><input type="password" id="vt" autocomplete="off">
+<label for="gn">GreyNoise API key (optional, raises the free limit)</label><input type="password" id="gn" autocomplete="off">
+<div class="n">Keys stay in this browser's extension storage. Pages are scanned locally. Only the one IP or domain you click is sent to the sources listed in the README.</div>
+<button id="save">Save</button> <span id="ok" class="n"></span>
+<script src="options.js"></script></body></html>
